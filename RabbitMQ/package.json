@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "amqplib": "^0.10.5"
+  },
+  "name": "rabbitmq",
+  "version": "1.0.0",
+  "main": "consumer.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "publish": "node publisher.js",
+    "consume": "node consumer.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
